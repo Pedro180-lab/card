@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+    font-size: 20px;
+
+    font-family:'Trebuchet MS';
+}
+
+
+
+.number-followers{
+font-weight: 700 ;
+}
+
+.number-likes{
+font-weight: 700;
+
+}
+
+.number-photos{
+font-weight: 700;
+
+}
+
+.name-followers{
+font-weight: 400;
+color: hsl(227, 10%, 46%);
+}
+
+.name-likes{
+font-weight: 400;
+color: hsl(227, 10%, 46%);
+
+}
+
+.name-photos{
+font-weight: 400;
+color: hsl(227, 10%, 46%);
+
+}
+
+.pedro-paulo {
+    font-weight: 700;
+}
+
+.idade {
+    font-weight: 400;
+    color: hsl(227, 10%, 46%);
+
+}

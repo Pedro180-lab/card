@@ -1,0 +1,73 @@
+body {
+    background-color: hsl(185, 75%, 39%);
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    border-radius: 60px;
+}
+
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.imagem-provisoria {
+border-radius: 60px;
+
+}
+
+.card {
+    border-radius: 10px;
+
+    width: 300px;
+    height: 350px;
+
+    background-color: white;
+
+}
+.informacoes-1 {
+
+width: 300px;
+height: 250px;
+
+display: flex;
+flex-direction: column;
+
+align-items:  center;
+justify-content: center;
+gap: 10px;
+}
+
+.informacoes-2 {
+width: 300px;
+height: 100px;
+
+border-top: solid 1px hsl(240, 87%, 95%);
+
+
+
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+}
+
+.nome {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.followers, .likes, .photos  {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+ 
+
